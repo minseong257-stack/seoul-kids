@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-11-30T17:32:55.013Z",
+ "updatedAt": "2026-12-01T09:39:45.077Z",
  "sample": true,
- "count": 2,
+ "count": 4,
  "items": [
   {
    "id": "S261119110035761720",
@@ -26,6 +26,28 @@
    "summary": "-어린이 생태탐정 시리즈 -고덕수변생태공원의 야생조류에 대해 알아보자 -야생조류 도감만들기 만나는 장소 : 고덕수변생태공원 교육장 앞 참여대상 : 가족 신청방법: 서울시 공공서비스 선착순예약 진행날짜 및 시간 :12.5(토),12.12(토)10:00~11:30, 14:00~15:30 준비물 : 새 먹이용 가족별 단감이나 사과 또는 귤 1~2개 참가비용: 무료 문의 : 고덕수변생태공원 02-4"
   },
   {
+   "id": "S261120085938221422",
+   "title": "(고덕)(일)겨울숲의 새들을 만나요",
+   "place": "광나루한강공원>고덕수변생태공원",
+   "gu": "강동구",
+   "category": "공원탐방",
+   "status": "접수중",
+   "target": "가족",
+   "free": true,
+   "fee": "무료",
+   "method": "선착순",
+   "applyStart": "2026-11-24T00:01:00+09:00",
+   "applyEnd": "2026-12-13T00:02:00+09:00",
+   "useStart": "2026-12-06T00:00:00+09:00",
+   "useEnd": "2026-12-13T00:00:00+09:00",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120085938221422",
+   "img": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795132965341TE6FYEUO0ET9P7B85J5Q5T1T2",
+   "tel": "02-426-0755",
+   "lat": 37.57015269664431,
+   "lng": 127.15577933498284,
+   "summary": "-고덕수변생태공원에는 어떤 새가 살까? -새 먹이대 관찰하기 -조류도감 만들기 만나는 장소 : 고덕수변생태공원 교육장 앞 참여대상 : 가족 신청방법: 서울시 공공서비스 선착순예약 진행날짜 및 시간 :12.6(일),12.13(일)10:00~11:30, 14:00~15:30 준비물 : 새먹이용 가족별 단감 또는 사과 또는 귤 1~2개 참가비용: 무료 문의 : 고덕수변생태공원 02-426-0755"
+  },
+  {
    "id": "S261124093150069119",
    "title": "[월드컵공원] 꽁지 불빛 반딧불이 해설(12월)",
    "place": "서울특별시 산악문화체험센터>반딧불이생태관",
@@ -46,6 +68,28 @@
    "lat": 37.57006,
    "lng": 126.87948,
    "summary": "</p><figure class=\"easyimage easyimage-full\"><img alt=\"\" src=\"blob:https://yeyak.seoul.go.kr/f2f0e4c8-f1b4-4fa9-b97b-41bf7b839f3a\" width=\"1080\" /> <figcaption></figcaption> </figure> <figure class=\"easyimage easyimage-fu"
+  },
+  {
+   "id": "S261127093816812617",
+   "title": "[강서습지] 강서습지 새를 보다",
+   "place": "강서한강공원>강서습지생태공원>강서습지생태공원안내센터",
+   "gu": "강서구",
+   "category": "자연/과학",
+   "status": "접수중",
+   "target": "가족(초등이상 포함 가족)",
+   "free": true,
+   "fee": "무료",
+   "method": "",
+   "applyStart": "2026-11-27T00:00:00+09:00",
+   "applyEnd": "2026-12-31T00:00:00+09:00",
+   "useStart": "2026-11-27T00:00:00+09:00",
+   "useEnd": "2026-12-31T00:00:00+09:00",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261127093816812617",
+   "img": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17957399697279STHDYYJ81E0PNMN1KH9HZ4WQ",
+   "tel": "",
+   "lat": 37.586039665497296,
+   "lng": 126.81714580273987,
+   "summary": "</p><div style=\"text-align: left;\"> <div><span style=\"font-size: 14px;\"><strong> </strong></span><span style=\"font-size: 14px;\"></span></div> </div> <figure class=\"image\"><img alt=\"12월 강서습지 새를보다(일정).jpg\" class=\"v_img\" sr"
   }
  ]
 }
