@@ -1,8 +1,30 @@
 {
- "updatedAt": "2026-12-13T20:29:01.204Z",
+ "updatedAt": "2026-12-14T09:16:02.879Z",
  "sample": true,
- "count": 2,
+ "count": 3,
  "items": [
+  {
+   "id": "S261210140537110053",
+   "title": "2027년 우리 가족 박물관 여행(겨울방학) 수강생 모집 (1~8회차)",
+   "place": "서울역사박물관",
+   "gu": "종로구",
+   "category": "교육체험",
+   "status": "안내중",
+   "target": "가족(초등학생을 동반한 가족(미취학 아동 및 중고생 참여 불가))",
+   "free": true,
+   "fee": "무료",
+   "method": "",
+   "applyStart": "2026-12-22T10:00:00+09:00",
+   "applyEnd": "2026-12-27T17:00:00+09:00",
+   "useStart": "2027-01-05T00:00:00+09:00",
+   "useEnd": "2027-01-08T00:00:00+09:00",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261210140537110053",
+   "img": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796880084381OXV21VMORIPSNINCIJBA4Y8UJ",
+   "tel": "02) 724-0203 / 9750 ",
+   "lat": 37.570500279648634,
+   "lng": 126.97037430869801,
+   "summary": ""
+  },
   {
    "id": "S261124093150069119",
    "title": "[월드컵공원] 꽁지 불빛 반딧불이 해설(12월)",
