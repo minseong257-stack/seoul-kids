@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-14T09:16:02.879Z",
+ "updatedAt": "2026-12-14T23:40:10.981Z",
  "sample": true,
- "count": 3,
+ "count": 4,
  "items": [
   {
    "id": "S261210140537110053",
@@ -46,6 +46,28 @@
    "lat": 37.57006,
    "lng": 126.87948,
    "summary": "</p><figure class=\"easyimage easyimage-full\"><img alt=\"\" src=\"blob:https://yeyak.seoul.go.kr/f2f0e4c8-f1b4-4fa9-b97b-41bf7b839f3a\" width=\"1080\" /> <figcaption></figcaption> </figure> <figure class=\"easyimage easyimage-fu"
+  },
+  {
+   "id": "S261214095621975412",
+   "title": "2027년 겨울방학 교육프로그램 내 친구 박물관 모집",
+   "place": "서울역사박물관",
+   "gu": "종로구",
+   "category": "역사",
+   "status": "안내중",
+   "target": "어린이(내 친구 박물관)",
+   "free": true,
+   "fee": "무료",
+   "method": "",
+   "applyStart": "2026-12-16T10:00:00+09:00",
+   "applyEnd": "2026-12-29T00:00:00+09:00",
+   "useStart": "2026-12-14T00:00:00+09:00",
+   "useEnd": "2027-02-02T00:00:00+09:00",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261214095621975412",
+   "img": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1797210162830AEKFFLDSZ4S9K1BN5CJKJ1FC6",
+   "tel": "02-724-0236,0191",
+   "lat": 37.570500279648634,
+   "lng": 126.97037430869801,
+   "summary": "</p><!--StartFragment--> <p class=\"0\" style=\"text-align: center; line-height: 130%; margin-right: 5.7pt; margin-left: 3.1pt; -ms-word-break: keep-all; mso-pagination: none; mso-padding-alt: 0pt 0pt 0pt 0pt;\"><br /> <br /"
   },
   {
    "id": "S261120094235570725",
