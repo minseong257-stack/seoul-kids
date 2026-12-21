@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:02:08.293Z",
+ "updatedAt": "2026-12-21T13:39:05.017Z",
  "sample": true,
  "count": 6,
  "items": [
@@ -97,11 +97,11 @@
    "place": "서울역사박물관",
    "gu": "종로구",
    "category": "역사",
-   "status": "안내중",
+   "status": "접수중",
    "target": "성인(특강에 관심 있는 성인 누구나)",
    "free": true,
    "fee": "무료",
-   "method": "선착순",
+   "method": "",
    "applyStart": "2026-12-21T10:00:00+09:00",
    "applyEnd": "2027-01-04T17:00:00+09:00",
    "useStart": "2026-12-21T00:00:00+09:00",
@@ -111,7 +111,7 @@
    "tel": "02-724-0199 / 0191",
    "lat": 37.570500279648634,
    "lng": 126.97037430869801,
-   "summary": "</p><span style=\"color:null;\"><span style=\"line-height:200%\"><span style=\"font-size:14.0pt\"><span style=\"font-family:맑은 고딕\"><span style=\"letter-spacing:0.1pt\"><span style=\"font-weight:bold\">□ </span></span></span></span>"
+   "summary": "</p><p><img alt=\"\" src=\"/management/ckImgSubmit.do?uid=76b7f3dd-3ad1-42c9-8074-50c275285579 fileName=2026년 공고문 정원용의 다양한 글쓰기_수정본001.jpg\" /></p> <p><span style=\"line-height:200%\"><span style=\"text-autospace:none\"><span lan"
   },
   {
    "id": "S261219102455644131",
