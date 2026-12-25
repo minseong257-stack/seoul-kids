@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-25T00:57:55.142Z",
+ "updatedAt": "2026-12-25T12:43:39.460Z",
  "sample": true,
- "count": 6,
+ "count": 5,
  "items": [
   {
    "id": "S261124093150069119",
@@ -90,28 +90,6 @@
    "lat": 37.570500279648634,
    "lng": 126.97037430869801,
    "summary": ""
-  },
-  {
-   "id": "S261217141334982364",
-   "title": "기증유물특별전《사대부본색 정원용》전시 연계 특강",
-   "place": "서울역사박물관",
-   "gu": "종로구",
-   "category": "역사",
-   "status": "접수중",
-   "target": "성인(특강에 관심 있는 성인 누구나)",
-   "free": true,
-   "fee": "무료",
-   "method": "",
-   "applyStart": "2026-12-21T10:00:00+09:00",
-   "applyEnd": "2027-01-04T17:00:00+09:00",
-   "useStart": "2026-12-21T00:00:00+09:00",
-   "useEnd": "2027-01-09T00:00:00+09:00",
-   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261217141334982364",
-   "img": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17975548793248CSNWPY7B9GA0UON0L8NY4DH7",
-   "tel": "02-724-0199 / 0191",
-   "lat": 37.570500279648634,
-   "lng": 126.97037430869801,
-   "summary": "</p><p><img alt=\"\" src=\"/management/ckImgSubmit.do?uid=76b7f3dd-3ad1-42c9-8074-50c275285579 fileName=2026년 공고문 정원용의 다양한 글쓰기_수정본001.jpg\" /></p> <p><span style=\"line-height:200%\"><span style=\"text-autospace:none\"><span lan"
   },
   {
    "id": "S261219102455644131",
