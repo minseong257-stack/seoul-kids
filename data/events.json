@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T00:26:25.267Z",
+ "updatedAt": "2026-12-28T14:56:05.443Z",
  "sample": true,
  "count": 5,
  "items": [
@@ -75,7 +75,7 @@
    "place": "서울특별시 산악문화체험센터>반딧불이생태관",
    "gu": "마포구",
    "category": "자연/과학",
-   "status": "안내중",
+   "status": "접수중",
    "target": "제한없음",
    "free": true,
    "fee": "무료",
