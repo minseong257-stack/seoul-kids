@@ -1,8 +1,30 @@
 {
- "updatedAt": "2027-01-02T01:45:52.279Z",
+ "updatedAt": "2027-01-02T12:42:43.062Z",
  "sample": true,
- "count": 3,
+ "count": 4,
  "items": [
+  {
+   "id": "S261218134211220455",
+   "title": "2027년 우리 가족 박물관 여행(겨울방학) 수강생 모집 (9~16회차)",
+   "place": "서울역사박물관",
+   "gu": "종로구",
+   "category": "교육체험",
+   "status": "접수중",
+   "target": "가족(초등학생을 동반한 가족(미취학 아동 및 중고생 참여 불가))",
+   "free": true,
+   "fee": "무료",
+   "method": "",
+   "applyStart": "2026-12-29T10:00:00+09:00",
+   "applyEnd": "2027-01-03T17:00:00+09:00",
+   "useStart": "2027-01-12T00:00:00+09:00",
+   "useEnd": "2027-01-15T00:00:00+09:00",
+   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261218134211220455",
+   "img": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1797569077754XQZAW5ER3BTCD5PAP0BXMVDHI",
+   "tel": "02) 724-0203 / 9750 ",
+   "lat": 37.570500279648634,
+   "lng": 126.97037430869801,
+   "summary": ""
+  },
   {
    "id": "S261228090308917507",
    "title": "2027년 우리 가족 박물관 여행(겨울방학) 수강생 모집 (17~24회차)",
